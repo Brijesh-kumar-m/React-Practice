@@ -20,6 +20,12 @@ function CountApp() {
       <button style={{ margin: "5px" }} onClick={increment}>Increment</button>
       <button style={{ margin: "5px" }} onClick={decrement}>Decrement</button>
       <button style={{ margin: "5px" }} onClick={reset}>Reset</button>
+      {/* <p>messages</p> */}
+      {count===10 && <p style={{ color: "red" }}>Congratulations! You've reached 10!</p>}
+      {count===-10 && <p style={{ color: "green" }}>Congratulations! You've reached -10!</p>}
+      {count>10 && <p style={{ color: "blue" }}>Count is greater than 10!</p>
+      }
+
     </div>
   )
 }
